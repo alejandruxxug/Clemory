@@ -1,0 +1,28 @@
+{
+  "name": "clemory",
+  "version": "0.0.1",
+  "description": "A shared, self-maintaining context layer for AI coding agents.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "clemory": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "gray-matter": "^4.0.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0"
+  }
+}
